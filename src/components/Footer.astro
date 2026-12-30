@@ -102,7 +102,11 @@ const nav = navDefs.map((n) => ({ label: t(n.key), href: localize(n.path, lang) 
         © {year} {SITE.legalName}. {t('footer.rights')}
         <span class="ml-1 inline-block whitespace-nowrap">
           {t('footer.madeBy')}{' '}
-          <span class="text-paper">Manke Websolutions</span>
+          <a
+            href="https://manke-websolutions.de/"
+            target="_blank"
+            rel="noopener"
+            class="link-line text-paper">Manke Websolutions</a>
         </span>
       </p>
       <ul class="flex flex-wrap gap-6">
